@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Finish Project",
+        "description": "Complete coding, testing, and final PPT",
+        "category": "Work",
+        "completed": false
+    },
+    {
+        "title": "Buy Groceries",
+        "description": "Milk, Bread, Eggs, Vegetables",
+        "category": "Personal",
+        "completed": true
+    },
+    {
+        "title": "Prepare for Meeting",
+        "description": "Review documents and prepare notes",
+        "category": "Urgent",
+        "completed": false
+    },
+    {
+        "title": "Read Python Book",
+        "description": "Revise file handling and OOP concepts",
+        "category": "Personal",
+        "completed": false
+    }
+]
